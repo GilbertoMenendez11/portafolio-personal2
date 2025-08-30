@@ -12,3 +12,6 @@ desarrollo.
 Gilberto Menendez - Estudiante de Desarrollo Web
 ## Fecha
 22-08-2025
+
+## Versión
+v2.0 - Agregada sección de proyectos
